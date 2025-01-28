@@ -1,0 +1,17 @@
+const express=require("express");
+const app=express();
+const cors = require("cors");
+
+
+const db_connect=require("./connect_db");
+require("dotenv").config();
+db_connect();
+
+
+app.use(express.json());
+app.use(cors());
+app.use("/product", require("./routes/products"))
+app.use("/commande", require("./routes/commande"))
+
+
+app.listen(process.env.PORT, (err)=>err?console.log(err):console.log("server is running"))

@@ -1,0 +1,167 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.bigbarr{
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin:  10px 50px !important;
+  color: white !important;
+  width: 100% !important;
+}
+
+.navitems{
+  color: white !important;
+  display: flex !important;
+  justify-content: space-around !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+
+
+
+.searchbttn{
+  background-color: #ff9c00 !important;
+  border: #ff9c00 !important;
+  outline: none !important;
+  border-radius: 50px !important;
+  width: 40px;
+}
+
+.searchbttn svg{
+  color: white !important;
+  width: 100% !important;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-control{
+  border-radius: 50px !important;
+  width: 450px !important;
+  outline: none !important;
+  border: none !important;
+
+}
+
+.form{
+  width: 70% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  
+}
+
+.nav{
+  width: 30% !important;
+  color: white !important;
+}
+
+.services{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.service-img{
+  width: 30%;
+}
+
+
+.productsec{
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.category-items{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: row;
+  width: 60%;
+  border-bottom: 1px solid #bababd ;
+}
+
+/* #78b144 */
+
+.allproducts , .vegetables , .fruits , .juices{
+  outline: none;
+  background-color: transparent;
+  border: none;
+}
+
+.allproducts:hover , .vegetables:hover , .fruits:hover , .juices:hover{
+  color: #78b144;
+  border-bottom: 1px solid #78b144;
+}
+
+.productlist{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card{
+  margin-bottom:20px ;
+  margin-right: 20px;
+}
+
+.card-img{
+  max-width: 286px !important;
+  min-width: 286px !important;
+  max-height: 286px !important;
+  min-height: 286px !important;
+}
+
+.commande-table{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0px 50px;
+}
