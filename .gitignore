@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Secrets: keep env files out of git
+.env
+.env.*
+!.env.example
